@@ -1,0 +1,30 @@
+# Google Apps Script
+*.gas
+.clasp.json
+.clasprc.json
+
+# Logs
+*.log
+logs/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files (use output/ directory instead)
+*.csv
+*.json
+*.xlsx
+output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
